@@ -3,29 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Sunrise Bakery</title>
+  <title>Request Service | BioMed Care</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <a href="index.html" class="logo">Sunrise Bakery</a>
+    <a href="index.html" class="logo">BioMed Care</a>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="contact.html" aria-current="page">Request Service</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="contact">
-      <h1>Place an order</h1>
-      <p>Send us your order and we'll confirm by phone within a day.</p>
+      <h1>Request a service</h1>
+      <p>Tell us about your equipment and we'll get back to you within one working day.</p>
 
-      <form id="order-form" novalidate>
+      <form id="service-form" novalidate>
         <label for="name">Full name</label>
         <input type="text" id="name" name="name" required>
+
+        <label for="facility">Hospital, clinic or lab</label>
+        <input type="text" id="facility" name="facility" required>
 
         <label for="phone">Phone number</label>
         <input type="tel" id="phone" name="phone" placeholder="024 123 4567" required>
@@ -33,24 +36,25 @@
         <label for="email">Email</label>
         <input type="email" id="email" name="email" required>
 
-        <label for="item">What would you like?</label>
-        <select id="item" name="item" required>
-          <option value="">Choose an item</option>
-          <option>Sugar Bread</option>
-          <option>Meat Pie</option>
-          <option>Doughnuts</option>
+        <label for="service">Service needed</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service</option>
+          <option>Preventive Maintenance</option>
+          <option>Calibration &amp; Testing</option>
+          <option>Staff Training</option>
+          <option>Emergency Repair</option>
         </select>
 
-        <label for="message">Notes</label>
+        <label for="message">Describe the equipment or problem</label>
         <textarea id="message" name="message" rows="4"></textarea>
 
-        <button type="submit" class="btn">Send order</button>
+        <button type="submit" class="btn">Send request</button>
       </form>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Sunrise Bakery · Osu, Accra · Open Mon–Sat, 6am–6pm</p>
+    <p>&copy; 2026 BioMed Care · Accra, Ghana · Mon–Fri, 8am–5pm · Emergency repairs available</p>
   </footer>
   <script src="script.js"></script>
 </body>
