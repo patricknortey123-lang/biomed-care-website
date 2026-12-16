@@ -106,3 +106,6 @@ footer {
   .hero { flex-direction: column-reverse; text-align: center; }
   .cards { grid-template-columns: 1fr; }
 }
+
+.error { color: #b3261e; font-size: 0.9rem; }
+.success { color: #1e7b34; font-weight: 600; }
