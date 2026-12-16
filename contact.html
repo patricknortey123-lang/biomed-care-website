@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Sunrise Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Sunrise Bakery</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact">
+      <h1>Place an order</h1>
+      <p>Send us your order and we'll confirm by phone within a day.</p>
+
+      <form id="order-form" novalidate>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" placeholder="024 123 4567" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="item">What would you like?</label>
+        <select id="item" name="item" required>
+          <option value="">Choose an item</option>
+          <option>Sugar Bread</option>
+          <option>Meat Pie</option>
+          <option>Doughnuts</option>
+        </select>
+
+        <label for="message">Notes</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit" class="btn">Send order</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sunrise Bakery · Osu, Accra · Open Mon–Sat, 6am–6pm</p>
+  </footer>
+</body>
+</html>
