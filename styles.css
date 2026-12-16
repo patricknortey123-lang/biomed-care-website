@@ -27,7 +27,7 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-links a { text-decoration: none; }
 .nav-links a[aria-current="page"] { border-bottom: 2px solid #fff; }
 
-main { padding: 2rem 5%; }
+main section { padding: 3rem 5%; }
 h1, h2 { margin-bottom: 1rem; }
 
 .btn {
@@ -49,7 +49,6 @@ h1, h2 { margin-bottom: 1rem; }
   display: flex;
   align-items: center;
   gap: 2rem;
-  margin: -2rem -5.6% 3rem;
   padding: 4rem 5%;
   background: linear-gradient(135deg, #1d3557, #2a6f97);
   color: #fff;
@@ -60,7 +59,24 @@ h1, h2 { margin-bottom: 1rem; }
 .hero-text { flex: 1; }
 .hero img { flex: 1; min-width: 0; max-width: 420px; }
 
-/* Menu cards (Grid) */
+/* How it works steps (Flexbox) */
+.steps { background: #e3eff5; }
+.steps ol { display: flex; gap: 1.5rem; list-style: none; counter-reset: step; }
+.steps li { flex: 1; counter-increment: step; }
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 50%;
+  background: #1d3557;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Service cards (Grid) */
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -116,7 +132,7 @@ footer {
   .nav-links { display: none; flex-direction: column; gap: 0.8rem; padding-top: 1rem; }
   .nav-links.open { display: flex; }
   .hero { flex-direction: column-reverse; text-align: center; }
-  .cards { grid-template-columns: 1fr; }
+  .steps ol { flex-direction: column; }
 }
 
 .error { color: #b3261e; font-size: 0.9rem; }
