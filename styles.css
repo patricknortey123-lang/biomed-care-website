@@ -5,7 +5,11 @@ body {
   line-height: 1.6;
   color: #0b1d33;
   background: #f4f9fb;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
+main { flex: 1; }
 
 a { color: inherit; }
 img { max-width: 100%; height: auto; display: block; }
