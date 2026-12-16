@@ -8,7 +8,7 @@ body {
 }
 
 a { color: inherit; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 /* Header and navigation (Flexbox) */
 .site-header {
@@ -48,14 +48,16 @@ h1, h2 { margin-bottom: 1rem; }
   gap: 2rem;
   margin-bottom: 3rem;
 }
-.hero-text, .hero img { flex: 1; }
+.hero-text { flex: 1; }
+.hero img { flex: 1; min-width: 0; max-width: 420px; }
 
 /* Menu cards (Grid) */
 .cards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1.5rem;
 }
+.card img { height: 120px; width: auto; margin: 0 auto 1rem; }
 .card {
   background: #fff;
   padding: 1rem;
