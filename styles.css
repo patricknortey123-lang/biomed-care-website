@@ -9,3 +9,77 @@ body {
 
 a { color: inherit; }
 img { max-width: 100%; display: block; }
+
+/* Header and navigation (Flexbox) */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: #c4661f;
+  color: #fff;
+}
+.logo { font-size: 1.4rem; font-weight: bold; text-decoration: none; }
+.nav-links { display: flex; gap: 1.5rem; list-style: none; }
+.nav-links a { text-decoration: none; }
+.nav-links a[aria-current="page"] { border-bottom: 2px solid #fff; }
+
+main { padding: 2rem 5%; }
+h1, h2 { margin-bottom: 1rem; }
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background: #c4661f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: #a3521a; }
+
+/* Hero (Flexbox) */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.hero-text, .hero img { flex: 1; }
+
+/* Menu cards (Grid) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Form */
+#order-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+}
+#order-form label { margin-top: 1rem; font-weight: 600; }
+#order-form input, #order-form select, #order-form textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccb69c;
+  border-radius: 6px;
+  font: inherit;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #3b2a1a;
+  color: #fff;
+}
