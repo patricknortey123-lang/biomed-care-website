@@ -7,8 +7,8 @@ toggle.addEventListener("click", () => {
   toggle.setAttribute("aria-expanded", open);
 });
 
-// Feature 2: order form validation (only runs on the contact page)
-const form = document.querySelector("#order-form");
+// Feature 2: service request form validation (only runs on the contact page)
+const form = document.querySelector("#service-form");
 
 if (form) {
   form.addEventListener("submit", (event) => {
@@ -19,7 +19,8 @@ if (form) {
       ["name", (v) => v.length >= 2, "Please enter your name."],
       ["phone", (v) => /^0\d{9}$/.test(v.replace(/\s/g, "")), "Enter a 10-digit phone number, e.g. 024 123 4567."],
       ["email", (v) => /^\S+@\S+\.\S+$/.test(v), "Enter a valid email address."],
-      ["item", (v) => v !== "", "Please choose an item."],
+      ["facility", (v) => v.length >= 2, "Please enter your facility name."],
+      ["service", (v) => v !== "", "Please choose a service."],
     ];
 
     let valid = true;
@@ -35,7 +36,7 @@ if (form) {
     }
 
     if (valid) {
-      form.innerHTML = '<p class="success">Thank you! Your order was sent. We will call you to confirm.</p>';
+      form.innerHTML = '<p class="success">Thank you! Your request was sent. We will contact you within one working day.</p>';
     }
   });
 }
