@@ -61,7 +61,7 @@ h1, h2 { margin-bottom: 1rem; }
 .hero .btn { background: #2ec4b6; color: #0b1d33; font-weight: 600; }
 .hero .btn:hover { background: #25a99c; }
 .hero-text { flex: 1; }
-.hero img { flex: 1; min-width: 0; max-width: 420px; }
+.hero img { flex: 1; min-width: 0; width: 100%; max-width: 420px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); }
 
 /* How it works steps (Flexbox) */
 .steps { background: #e3eff5; }
@@ -86,7 +86,14 @@ h1, h2 { margin-bottom: 1rem; }
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1.5rem;
 }
-.card img { height: 120px; width: auto; margin: 0 auto 1rem; }
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+.card img.icon { object-fit: contain; padding: 2rem; background: #e3eff5; }
 .card {
   border-top: 4px solid #2ec4b6;
   background: #fff;
