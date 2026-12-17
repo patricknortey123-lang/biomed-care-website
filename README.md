@@ -1,5 +1,7 @@
 # BioMed Care Website
 
+**Live site:** https://patricknortey123-lang.github.io/biomed-care-website/
+
 A two-page website for a biomedical engineering service in Accra. Clinics and hospitals can see the services offered and request maintenance, calibration, training or repairs.
 
 ## Pages
